@@ -1,2 +1,0 @@
-# earntaka
-earn taka free
